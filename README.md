@@ -17,7 +17,8 @@ The SCR V-I characteristic consists of forward blocking, forward conduction and 
 4. PIN DIAGRAM / SYMBOL
 SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
 5. CIRCUIT CONNECTION
-6. <img width="1593" height="437" alt="WhatsApp Image 2026-11-29 at 2 57 02 PM" src="https://github.com/user-attachments/assets/c5ef993b-c33a-4c13-a1fe-1a66de9fc089" />
+6. <img width="876" height="520" alt="image" src="https://github.com/user-attachments/assets/513eaf73-1d13-4b63-934b-f4bd2161d558" />
+
 
 
 7. 
@@ -60,7 +61,8 @@ VAK (V)	IAK (mA)
 	
 	
 9. CALCULATIONS / GRAPH
-10. <img width="1595" height="458" alt="WhatsApp Image 2026-11-29 at 2 57 03 PM" src="https://github.com/user-attachments/assets/ed1530aa-96ef-4807-bc4a-64f3aef9a7b6" />
+10. <img width="972" height="492" alt="image" src="https://github.com/user-attachments/assets/2acbb1f4-9b08-4e9e-9a64-050257712742" />
+
 
 Forward breakover voltage, VBO = 11.5 V (from the recorded observation).
 Holding voltage, VH ≈ 0.72 V (from the recorded observation).
